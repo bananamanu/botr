@@ -265,6 +265,8 @@ BattleLore V1 signale classe et type par des bannières et des fanions fixés au
 | `fanion_melee` / `fanion_distance` (v1) | 75 mm | Fanion à queue d'aronde 28 × 17 mm, fixé sur le côté du mât, fer de lance |
 | `banniere_v2_melee` / `banniere_v2_distance` (essai) | 60 mm | Tissu ondulé, bas à trois pointes, tissu enroulé sur la traverse, cordelières à glands, fer en feuille, bagues sur le mât |
 
+Les fichiers STL sont rangés dans le vault : `04 - Composants/Bannières/STL/v1/` pour la v1, `04 - Composants/Bannières/STL/v2-essai/` pour l'essai v2.
+
 Une visionneuse 3D privée montre les six modèles sur un plateau de 60 mm à côté de figurines d'échelle. Points de vigilance : fentes de l'icône Mêlée et corde de l'arc proches de la limite d'impression (corde épaissie à environ 0,6 mm) ; cordelières de la v2 fragiles (Ø 0,9 mm sur 7 mm).
 
 ### Devis (18/11)

@@ -58,6 +58,9 @@
 # Trois rendus de plateau (58 Mo), utilisés par livret-regles.sla, non versionnés :
 #   06 - Images/plateau-normal.png, 06 - Images/plateau-epique.png, 06 - Images/plans/plateau-normal.png
 
+# Sources de référence tierces (livrets commerciaux) : gardées dans le vault, jamais publiées
+/00 - META/Sources/
+
 # Sauvegardes automatiques de Scribus
 *_autosave_*.sla
 
