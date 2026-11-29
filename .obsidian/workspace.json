@@ -27,12 +27,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "08 - Livrets/Livret_de_reference.md",
+                "file": "08 - Livrets/Livret_Factions.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Livret_de_reference"
+              "title": "Livret_Factions"
+            }
+          },
+          {
+            "id": "47321883b93d62b7",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.0"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notes de version 1.15.0"
             }
           },
           {
@@ -62,7 +74,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -137,7 +149,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "08 - Livrets/Livret_de_reference.md",
+                "file": "08 - Livrets/Livret_Factions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -240,24 +252,24 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "d6233f6418b1ba33",
+  "active": "47321883b93d62b7",
   "lastOpenFiles": [
-    "07 - Aides de jeu/Aide_de_jeu_compilee.pdf",
-    "08 - Livrets/livret-reference.sla.322",
-    "08 - Livrets/livret-reference.sla.4073",
-    "08 - Livrets/livret-reference_autosave_25_10_2026_22_22.sla",
-    "08 - Livrets/livret-reference_autosave_25_10_2026_22_22.sla.3671",
-    "08 - Livrets/livret-reference.sla.3319",
-    "08 - Livrets/livret-reference_autosave_25_10_2026_22_12.sla",
-    "08 - Livrets/livret-reference_autosave_25_10_2026_22_12.sla.3073",
-    "08 - Livrets/livret-reference_autosave_25_10_2026_22_01.sla",
-    "08 - Livrets/livret-reference_autosave_25_10_2026_22_01.sla.2475",
+    "bl_epic_en.pdf",
+    "08 - Livrets/livret-factions.sla.8299",
+    "08 - Livrets/livret-factions.sla.8129",
+    "08 - Livrets/livret-factions_autosave_27_10_2026_06_10.sla",
+    "08 - Livrets/livret-factions_autosave_27_10_2026_06_10.sla.7781",
+    "08 - Livrets/livret-factions_autosave_27_10_2026_06_00.sla",
+    "08 - Livrets/livret-factions_autosave_27_10_2026_06_00.sla.7183",
+    "08 - Livrets/Livret_de_regles.md",
+    "08 - Livrets/Livret_Factions.md",
+    "08 - Livrets/livret-factions.sla.6840",
+    "08 - Livrets/livret-factions_autosave_27_10_2026_05_50.sla",
+    "08 - Livrets/livret-factions_autosave_27_10_2026_05_50.sla.6584",
+    "08 - Livrets/livret-factions_autosave_27_10_2026_05_40.sla",
+    "08 - Livrets/Livret_de_reference.md",
     "06 - Images/hexagone_plaine.png",
     "06 - Images/plaine.png",
-    "08 - Livrets/livret-reference.sla.1746",
-    "08 - Livrets/Livret_Factions.md",
-    "08 - Livrets/Livret_de_reference.md",
-    "08 - Livrets/Livret_de_regles.md",
     "06 - Images/livret/aragorn.png",
     "06 - Images/livret/cavalier_rohan.png",
     "06 - Images/exemples/guerrier_lossarnach.png",
