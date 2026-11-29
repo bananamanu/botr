@@ -3,9 +3,9 @@ projet: "Batailles de la Terre du Milieu"
 type: "regles"
 phase: "1"
 statut: "brouillon-a-tester"
-date_maj: "2026-10-17"
+date_maj: "2026-11-29"
 tags: [BdTdM, "type/regles", "phase/1", "statut/brouillon"]
-version: "0.7"
+version: "0.8"
 ---
 
 # Batailles de la Terre du Milieu — Règles de terrain
@@ -63,12 +63,13 @@ La ligne de vue **n'est pas bloquée** par :
 
 **Unités en hauteur (D162) :** une unité positionnée sur un hexagone de terrain surélevé ignore les unités **adjacentes à elle et en contrebas** lorsqu'elle trace sa ligne de vue. Toute autre unité interposée la bloque normalement, de même que le terrain bloquant.
 
-**Le Mûmakil (D138) :** la ligne de vue entre un Mûmakil et n'importe quelle unité est **toujours dégagée, dans les deux sens** — rien ne la bloque, ni les unités interposées, ni le terrain bloquant. La bête dépasse tout ce qui se trouve sur le champ de bataille : elle voit tout, et tout la voit. Seule exception de ce type dans le jeu.
+**Le Mûmakil (D138) :** la ligne de vue entre un Mûmakil et n'importe quelle unité est **toujours dégagée, dans les deux sens** — rien ne la bloque, ni les unités interposées, ni le terrain bloquant. La bête dépasse tout ce qui se trouve sur le champ de bataille : elle voit tout, et tout la voit.
+
+**Les unités volantes (D207) :** il en va de même pour toute unité dotée de **[Vol X]** — aujourd'hui le seul Roi-Sorcier sur l'ombre ailée. Sa ligne de vue vers n'importe quelle unité, et celle de n'importe quelle unité vers elle, est **toujours dégagée, dans les deux sens**.
 
 > 🎲 **Tranché au Playtest #5 (D138).** Le ruling s'était imposé de lui-même à la table — personne ne se demande sérieusement si un oliphant est caché derrière une ligne d'orques. Il est écrit ici parce qu'un joueur de convention, lui, posera la question.
 
-> ⚠️ **Point ouvert**
-> Les unités volantes (ex. Nazgûl montés sur créature ailée) et leurs interactions avec la ligne de vue seront précisées en Phase 2, avec le reste des règles de monstres avancés.
+> 🔄 **Point clos (D207).** Renvoyé en « Phase 2 » depuis juillet, il est réglé : une unité volante voit et est vue comme le Mûmakil. Le seul autre cas de vue hors norme du jeu.
 
 > 🔗 **Voir aussi** [[Regles_Base]] §7.4 — Ligne de vue
 
@@ -158,8 +159,7 @@ Non applicable — aucune unité ne peut occuper un hexagone de cours d'eau.
 
 Un hexagone de cours d'eau **ne bloque pas la ligne de vue**.
 
-> ⚠️ **Point ouvert**
-> Les règles de traversée pour les unités dotées de capacités spéciales (vol, etc.) seront définies en Phase 2.
+> 🔄 **Point clos (D186).** La traversée par une unité volante est réglée par [Vol X] (livret de référence) : elle survole unités et terrain, cours d'eau compris, et termine son vol hors cours d'eau.
 
 ---
 
@@ -275,6 +275,8 @@ Seules deux situations **bloquent** la retraite et infligent **1 touche par hexa
 > [[Regles_Base]] — [[Regles_Speciales]] — [[Document_de_cadrage]]
 
 ---
+
+*Version : 0.8 — Phase 1 — 2026-11-29. **D207** : la ligne de vue d'une unité dotée de [Vol X] est toujours dégagée, dans les deux sens, comme celle du Mûmakil (§2). Les deux points ouverts « Phase 2 » sur le vol sont clos, la traversée étant déjà réglée par [Vol X] (D186).*
 
 *Version : 0.7 — Phase 1 — 2026-10-17. **D193** : [Protection X] devient [Protection], 1 touche ignorée par attaque quel que soit le bâtiment (§9.2, §11). Le barème ruine/solide/fortification reste affiché sous la règle, pour l'historique.*
 

@@ -3,9 +3,9 @@ projet: "Batailles de la Terre du Milieu"
 type: "livret"
 phase: "P14a"
 statut: "en-cours"
-date_maj: "2026-10-17"
+date_maj: "2026-11-29"
 tags: [BdTdM, type/livret]
-version: "0.15"
+version: "0.17"
 ---
 
 # Batailles de la Terre du Milieu — Livret de règles
@@ -363,7 +363,7 @@ L'hexagone du tireur et celui de la cible ne comptent pas : une unité peut tire
 
 Quand la ligne longe exactement le côté commun à deux hexagones, elle n'est bloquée que si ces deux hexagones la bloquent l'un et l'autre.
 
-Une unité sur une colline voit par-dessus certaines unités (voir *Colline* dans le livret de référence). Le Mûmakil, qui domine tout le champ de bataille, a ses propres règles de vue (livret Factions). La mêlée n'a pas besoin de ligne de vue.
+Une unité sur une colline voit par-dessus certaines unités (voir *Colline* dans le livret de référence). Le Mûmakil, qui domine tout le champ de bataille, a ses propres règles de vue (livret Factions), comme les unités qui volent (voir *Vol* dans le livret de référence). La mêlée n'a pas besoin de ligne de vue.
 
 {ILLUS:ligne-de-vue — Morceau du champ de bataille. Des Archers de Minas Tirith (jeton vert à l'arc) et quatre cibles, chacune reliée à eux par une ligne tracée de centre à centre. Ligne 1, dégagée (en vert). Ligne 2, qui traverse un hexagone occupé par une unité amie des archers (en rouge, bloquée). Ligne 3, qui traverse un bois (en rouge, bloquée). Ligne 4, vers une cible qui se trouve elle-même dans un bois (en vert, dégagée). En encart : une ligne qui longe le côté commun à deux hexagones, dont un seul est occupé (en vert, dégagée).}
 

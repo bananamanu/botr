@@ -3,9 +3,9 @@ projet: "Batailles de la Terre du Milieu"
 type: "livret"
 phase: "P14b"
 statut: "en-cours"
-date_maj: "2026-10-17"
+date_maj: "2026-11-29"
 tags: [BdTdM, type/livret]
-version: "0.2"
+version: "0.4"
 ---
 
 # Batailles de la Terre du Milieu — Livret de référence
@@ -407,6 +407,7 @@ Précisions :
 - Quand la ligne longe exactement le côté commun à deux hexagones, elle n'est bloquée que si ces deux hexagones la bloquent l'un et l'autre.
 - Une unité sur une colline voit par-dessus les unités adjacentes en contrebas (voir *Colline*).
 - Cours d'eau, gué, pont et plaine ne bloquent pas la vue.
+- Une unité dotée de [Vol X] voit et est vue de tous : sa ligne de vue est toujours dégagée, dans les deux sens (voir *Vol*).
 - Certaines pièces ont leurs propres règles de vue, indiquées sur leur profil.
 - La mêlée n'a pas besoin de ligne de vue.
 
@@ -736,6 +737,7 @@ Certains scénarios s'écartent de ce modèle, par exemple en s'arrêtant sur un
 - Le terrain où elle s'arrête s'applique normalement au combat.
 - Elle peut attaquer après son vol, quelle que soit sa classe.
 - [Vol] ne change rien à la retraite : l'unité recule comme toute autre.
+- La ligne de vue entre cette unité et n'importe quelle autre est toujours dégagée, dans les deux sens : rien ne la bloque, ni unité ni terrain.
 
 ---
 

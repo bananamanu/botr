@@ -1,1 +1,69 @@
-/06 - Images/*
+# Images : seules celles qu'utilisent les .sla des livrets sont versionnées (29/11)
+/06 - Images/**
+!/06 - Images/**/
+!/06 - Images/badges/badge_doree.png
+!/06 - Images/badges/harad.png
+!/06 - Images/badges/khand.png
+!/06 - Images/badges/logo.png
+!/06 - Images/badges/mordor.png
+!/06 - Images/badges/rhun.png
+!/06 - Images/badges/rohan.png
+!/06 - Images/battlelore/berserker_uruk_hai.png
+!/06 - Images/battlelore/eclaireur_rohan.png
+!/06 - Images/battlelore/grimbold.png
+!/06 - Images/battlelore/hexagone_colline.png
+!/06 - Images/battlelore/hexagone_foret.png
+!/06 - Images/battlelore/hexagone_gue.png
+!/06 - Images/battlelore/hexagone_riviere.png
+!/06 - Images/battlelore/icons8-battle-100-white.png
+!/06 - Images/battlelore/icons8-crown-black.png
+!/06 - Images/battlelore/icons8-heart-96-white.png
+!/06 - Images/charte/fond_parchemin_A4_300dpi.png
+!/06 - Images/charte/separateur_01_300dpi.png
+!/06 - Images/charte/separateur_08_300dpi.png
+!/06 - Images/dés.png
+!/06 - Images/dés/archery.png
+!/06 - Images/dés/archery_black.png
+!/06 - Images/dés/finish.png
+!/06 - Images/dés/finish_white.png
+!/06 - Images/dés/icons8-battle-100-black.png
+!/06 - Images/dés/icons8-battle-100-white.png
+!/06 - Images/dés/icons8-battle-simple-100-black.png
+!/06 - Images/dés/icons8-battle-simple-100-white.png
+!/06 - Images/dés/icons8-crown-64.png
+!/06 - Images/dés/icons8-crown-black-64.png
+!/06 - Images/dés/icons8-gandalf-100-black.png
+!/06 - Images/dés/icons8-gandalf-100-white.png
+!/06 - Images/dés/icons8-sauron-100-black.png
+!/06 - Images/exemples/archer_harad.png
+!/06 - Images/exemples/archer_minas_tirith.png
+!/06 - Images/exemples/cavalier_warg.png
+!/06 - Images/exemples/chevalier_dol_amroth.png
+!/06 - Images/exemples/forlong.png
+!/06 - Images/exemples/gothmog.png
+!/06 - Images/exemples/guerrier_harad.png
+!/06 - Images/exemples/guerrier_lossarnach.png
+!/06 - Images/exemples/guerrier_minas_tirith.png
+!/06 - Images/exemples/guerrier_orc.png
+!/06 - Images/exemples/guerrier_orc_banniere.png
+!/06 - Images/exemples/guerrier_uruk_hai.png
+!/06 - Images/exemples/pisteur_orque.png
+!/06 - Images/hexagone_batiment.png
+!/06 - Images/hexagone_plaine.png
+!/06 - Images/hexagone_pont.png
+!/06 - Images/livret/aragorn.png
+!/06 - Images/livret/cavalier_rohan.png
+!/06 - Images/pions/archery.png
+!/06 - Images/pions/award.png
+# Trois rendus de plateau (58 Mo), utilisés par livret-regles.sla, non versionnés :
+#   06 - Images/plateau-normal.png, 06 - Images/plateau-epique.png, 06 - Images/plans/plateau-normal.png
+
+# Sauvegardes automatiques de Scribus
+*_autosave_*.sla
+
+# État de l'interface Obsidian, propre à chaque poste
+/.obsidian/workspace.json
+
+# Gros PDF de livrets : publiés en release GitHub plutôt que versionnés (E1, 29/11)
+/08 - Livrets/livret-regles.pdf
+/08 - Livrets/livret-reference.pdf

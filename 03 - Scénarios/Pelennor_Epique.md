@@ -3,9 +3,9 @@ projet: "Batailles de la Terre du Milieu"
 type: "scenario"
 phase: "1"
 statut: "jouable"
-date_maj: "2026-10-23"
+date_maj: "2026-11-29"
 tags: [BdTdM, "type/scenario", "phase/1", "statut/jouable", "format/epique", pelennor]
-version: "1.13"
+version: "1.14"
 ---
 
 # La Bataille des Champs du Pelennor — format Épique
@@ -29,7 +29,7 @@ Le scénario couvre le moment où les trois forces se rencontrent. Il est **fid�
 | **Orientation** | Le **Bien** occupe le côté de la **ligne 1**, le **Mal** celui de la **ligne 13** |
 | **Terrain** | **Aucun.** Le Pelennor est une plaine cultivée ; le relief est à Mindolluin, hors plateau |
 | **Durée** | Chrono **3 h 45**, déploiement non compté. On termine la manche en cours, puis on joue **une dernière manche annoncée** (D136) — compter 4 h 15 à 4 h 30 |
-| **Effectifs** | 30 unités au Bien, 31 au Mal |
+| **Effectifs** | 30 unités au Bien, 32 au Mal |
 
 ---
 
@@ -69,22 +69,26 @@ Aucun de ces quatre hexagones ne peut être occupé au déploiement.
 
 ## 3. Ordre de bataille
 
-**30 unités au Bien, 31 au Mal.** L'ordre de bataille a été allégé en P12 (D126) pour raccourcir la partie et tenir dans le stock de jetons livré.
+**30 unités au Bien, 32 au Mal.** L'ordre de bataille a été allégé en P12 (D126) pour raccourcir la partie et tenir dans le stock de jetons livré, puis retouché sur le front du Rohan (D202). Les coûts suivent le barème du livret Factions (D196-D197).
 
 ### 3.1 Camp du Bien
 
-**Section Droite — Le Rohan** *(65 pts, 10 unités)*
+**Section Droite — Le Rohan** *(76 pts, 10 unités)*
 
 | Unité | Nb | Options | Pts/u |
 |---|---|---|---|
-| Éored de cavalier | 1 | **Éomer** (Général, Destin 3), Faction | 13 |
+| Éored de cavalier | 1 | **Éomer** (Général, Destin 3), Faction | 14 |
 | Éored de cavalier | 1 | Bannière | 7 |
 | Éored de cavalier | 1 | Bannière — porte **Éowyn** et **Merry** (voir §5) | 7 |
-| Éored d'éclaireur | 4 | — | 3 |
-| Gardes royaux à cheval | 1 | **Théoden** (Général, Destin 1), Faction | 12 |
-| Gardes royaux à cheval | 2 | Bannière | 7 |
+| Éored de cavalier | 1 | — | 6 |
+| Éored d'éclaireur | 3 | — | 3 |
+| Gardes royaux à cheval | 1 | **Théoden** (Général, Destin 1), Faction | 13 |
+| Gardes royaux à cheval | 2 | Bannière | 8 |
+| *4 badges Faction [Férocité]* | | *à répartir, voir ci-dessous* | *+1 chacun* |
 
-**Quatre badges Faction [Férocité]** sont à répartir par le joueur du Rohan, librement, sur ses quatre unités **montées de mêlée** qui n'en portent pas déjà : les deux Éored de cavalier et les deux Gardes royaux à cheval. Tous sont **gratuits** — le total de 65 est fixe quel que soit le placement. **Aucun badge sur les Éored d'éclaireur.**
+**Quatre badges Faction [Férocité]** sont à répartir par le joueur du Rohan, librement, un par unité, parmi ses cinq unités **montées de mêlée** qui n'en portent pas déjà : les trois Éored de cavalier sans héros et les deux Gardes royaux à cheval. Ils coûtent 1 point chacun : le total de 76 est fixe quel que soit le placement. **Aucun badge sur les Éored d'éclaireur.**
+
+> 🔄 **D202 — un Éored d'éclaireur devient un Éored de cavalier (21/10).** En face, la Section Gauche du Mal reçoit un troisième Aurige de Khand, sans badge. Le front passe de 73 / 68 à **76 / 75**.
 
 > 🔄 **D141 — passé de six badges à quatre (Playtest #5).** L'ordre de bataille en imposait six pour quatre emplacements gratuits : deux tombaient forcément sur des éclaireurs, facturés +1 pièce. Or [Férocité] permet de riposter même en reculant — sur une **unité de tir montée qui ne va presque jamais au contact**, elle ne se déclenche jamais. Le Rohan payait 2 points pour deux badges morts. Ce n'est donc pas un affaiblissement : on cesse de facturer du vide, et le placement devient un vrai choix du joueur au lieu d'une contrainte arithmétique.
 
@@ -101,7 +105,7 @@ Aucun de ces quatre hexagones ne peut être occupé au déploiement.
 | Guerriers de Lossarnach | 1 | **Forlong le Gros** (Leader, Destin 2) | 7 |
 | Guerriers de Lossarnach | 1 | Faction Gondor | 5 |
 
-**Section Gauche — Le Retour du Roi** *(56 pts, 11 unités)*
+**Section Gauche — Le Retour du Roi** *(60 pts, 11 unités)*
 
 | Unité | Nb | Options | Pts/u |
 |---|---|---|---|
@@ -109,7 +113,7 @@ Aucun de ces quatre hexagones ne peut être occupé au déploiement.
 | Guerriers du Lamedon | 1 | **Angbor le Brave** (Leader, Destin 2) | 7 |
 | Guerriers du Lamedon | 1 | Faction Gondor | 5 |
 | Guerriers du Lamedon | 2 | — | 4 |
-| Rangers du Nord | 4 | Faction Gondor | 3 |
+| Rangers du Nord | 4 | Faction Gondor | 4 |
 | Guerriers de Minas Tirith | 1 | Bannière | 5 |
 | Guerriers de Minas Tirith | 1 | — | 4 |
 
@@ -117,7 +121,7 @@ Aucun de ces quatre hexagones ne peut être occupé au déploiement.
 
 ### 3.2 Camp du Mal
 
-**Section Centre — Le Mordor** *(64 pts, 10 unités)*
+**Section Centre — Le Mordor** *(66 pts, 10 unités)*
 
 | Unité | Nb | Options | Pts/u |
 |---|---|---|---|
@@ -125,36 +129,36 @@ Aucun de ces quatre hexagones ne peut être occupé au déploiement.
 | Troll du Mordor | 1 | — | 6 |
 | Bande d'uruk-hai | 1 | **Gothmog** (Général non-universel, Destin 2) | 11 |
 | Bande d'uruk-hai | 1 | — | 5 |
-| Bande d'orques du Morannon | 1 | Faction [Horde], Bannière | 5 |
-| Bande d'orques du Morannon | 1 | Faction [Horde] | 4 |
+| Bande d'orques du Morannon | 1 | Faction [Horde], Bannière | 6 |
+| Bande d'orques du Morannon | 1 | Faction [Horde] | 5 |
 | Bande d'orques du Mordor | 2 | Bannière | 5 |
 | Bande de pisteurs orques | 2 | — | 3 |
 
-**Section Gauche — Les royaumes déchus** *(65 pts, 13 unités)*
+**Section Gauche — Les royaumes déchus** *(75 pts, 14 unités)*
 
 | Unité | Nb | Options | Pts/u |
 |---|---|---|---|
-| Aurige de Khand | 1 | **Roi de Khand** (Leader, Destin 2) | 9 |
-| Aurige de Khand | 1 | — | 7 |
+| Aurige de Khand | 1 | **Roi de Khand** (Leader, Destin 2) | 10 |
+| Aurige de Khand | 2 | — | 7 |
 | Pillards de Khand (hache) | 1 | Faction [Mercenaire] | 4 |
 | Pillards de Khand (hache) | 1 | — | 5 |
 | Pillards de Khand (archers) | 1 | Faction [Mercenaire] | 2 |
 | Pillards de Khand (archers) | 1 | — | 3 |
 | Cohorte de piquiers orientaux | 1 | Faction [Discipline de cohorte] | 5 |
 | Cohorte d'archers orientaux | 2 | — | 3 |
-| Cohorte d'orientaux | 1 | Faction, Bannière | 5 |
+| Cohorte d'orientaux | 1 | Faction, Bannière | 6 |
 | Cohorte d'orientaux | 1 | Faction | 5 |
-| Cataphractaires orientaux | 1 | Bannière | 7 |
+| Cataphractaires orientaux | 1 | Bannière | 8 |
 | Cataphractaires orientaux | 1 | — | 7 |
 
 > 🔄 **D140 — Khand entre en piste avec deux [Mercenaire] (Playtest #5).** Le peuple était **le seul du scénario sans aucun badge Faction**, sa règle propre étant un malus que personne ne prend volontairement : chaque retrait forcé compte double, pour **−2 brut**. Deux Pillards la portent désormais, un de chaque type, et la Section perd 2 points **sans compensation**. Le badge est posé sur la figurine comme tout badge Faction. L'Aurige ne peut jamais le porter (D070) : seul corps régulier du peuple.
 
-**Section Droite — Les Mûmakil** *(56 pts, 8 unités)*
+**Section Droite — Les Mûmakil** *(60 pts, 8 unités)*
 
 | Unité | Nb | Options | Pts/u |
 |---|---|---|---|
-| Mûmakil | 2 | Faction [Poison] — **au tir seulement** (le [Howdah]) | 15 |
-| Archers du Harad | 2 | Faction [Poison] | 3 |
+| Mûmakil | 2 | Faction [Poison] — **au tir seulement** (le [Howdah]) | 16 |
+| Archers du Harad | 2 | Faction [Poison] | 4 |
 | Lanciers du Harad | 1 | Bannière | 4 |
 | Lanciers du Harad | 1 | — | 3 |
 | Pillards haradrim (mêlée) | 1 | **Suladan** (Leader, Destin 2) | 8 |
@@ -168,16 +172,16 @@ Aucun de ces quatre hexagones ne peut être occupé au déploiement.
 
 | Front (Bien / Mal) | Bien | Mal | Écart |
 |---|---|---|---|
-| **Gauche / Droite** — Aragorn vs Harad | 56 | 56 | **0** |
-| **Centre / Centre** — Dol Amroth vs Mordor | 62 | 64 | Mal +2 |
-| **Droite / Gauche** — Rohan vs Khand et Orientaux | 65 | 65 | **0** |
-| **Total** | **183** | **185** | **Mal +2** |
+| **Gauche / Droite** — Aragorn vs Harad | 60 | 60 | **0** |
+| **Centre / Centre** — Dol Amroth vs Mordor | 62 | 66 | Mal +4 |
+| **Droite / Gauche** — Rohan vs Khand et Orientaux | 76 | 75 | Bien +1 |
+| **Total** | **198** | **201** | **Mal +3** |
 
-**Deux Sections sur trois à parité exacte.** C'est le chiffre qui compte le plus : en 3 contre 3, chaque joueur affronte une Section et non l'armée entière, et un total global équilibré peut très bien cacher un front écrasé.
+**Les deux flancs à 1 point près, le Centre à 4 (D201, D202).** C'est le chiffre qui compte le plus : en 3 contre 3, chaque joueur affronte une Section et non l'armée entière, et un total global équilibré peut très bien cacher un front écrasé.
 
-Les effectifs sont volontairement asymétriques. Face au Harad, Aragorn aligne 11 unités contre 8 pour la même valeur — beaucoup de troupes légères face aux deux Mûmakil. Face à Khand et aux Orientaux, le Rohan n'en a que 10 contre 13, mais ce sont des Éored et des Gardes royaux. Le nombre contre la qualité, dans les deux sens.
+Les effectifs sont volontairement asymétriques. Face au Harad, Aragorn aligne 11 unités contre 8 pour la même valeur — beaucoup de troupes légères face aux deux Mûmakil. Face à Khand et aux Orientaux, le Rohan n'en a que 10 contre 14, mais ce sont des Éored et des Gardes royaux. Le nombre contre la qualité, dans les deux sens.
 
-> 🎲 **Méthode (D124).** Tous les coûts sont calculés depuis le **brut de matrice** de `[[Regles_Points]]` §5, additionné des suppléments de §3.3, puis compressé une seule fois par `round(brut ÷ 3) − 1` — jamais en additionnant des coûts finaux, la compression n'étant pas linéaire.
+> 🎲 **Méthode (D196-D197).** Le coût de base de chaque profil est celui du livret Factions, calculé depuis le brut de matrice et compressé une seule fois par `round(brut ÷ 3) − 1`. S'y ajoutent, hors compression, la bannière (+1), le badge Faction (+1, [Mercenaire] −1) et le Leader (1 + Destin, +3 s'il est Général).
 
 ## 4. Déploiement
 
@@ -207,7 +211,7 @@ Le placement est **libre à l'intérieur de la zone**. Seuls les Mûmakil ont de
 | **Bien — Section droite** | L1 M1 N1 O1 P1 Q1 · L2 M2 N2 O2 P2 · L3 M3 N3 O3 P3 Q3 · L4 M4 N4 O4 P4 | 10 | 22 hex. |
 | **Mal — Section droite** | C10 D10 · C11 D11 E11 · C12 D12 · C13 D13 E13 *(hors Mûmakil)* | 6 | 10 hex. |
 | **Mal — Centre** | H9 I9 J9 · G10 H10 I10 J10 · G11 H11 I11 J11 K11 · G12 H12 I12 J12 K12 · G13 H13 I13 J13 K13 | 10 | 22 hex. |
-| **Mal — Section gauche** | L10 M10 N10 O10 P10 · L11 M11 N11 O11 P11 Q11 · L12 M12 N12 O12 P12 · L13 M13 N13 O13 P13 Q13 | 13 | 22 hex. |
+| **Mal — Section gauche** | L10 M10 N10 O10 P10 · L11 M11 N11 O11 P11 Q11 · L12 M12 N12 O12 P12 · L13 M13 N13 O13 P13 Q13 | 14 | 22 hex. |
 
 Après l'allègement de D126, les zones sont larges — entre 45 % et 69 % d'occupation. Elles ne sont volontairement pas rétrécies : plus le déploiement offre de choix, plus il vaut la peine d'être joué.
 
@@ -295,8 +299,8 @@ Sa figurine, à pied, est **posée à côté** du plateau du **même éored qu'�
 
 | Élément | Quantité |
 |---|---|
-| **Jetons classe/mode** 🔵 mêlée | 23 |
-| **Jetons classe/mode** 🟢 distance | **18** *(16 unités de tir + 2 pour les Mûmakil)* |
+| **Jetons classe/mode** 🔵 mêlée | 25 |
+| **Jetons classe/mode** 🟢 distance | **17** *(15 unités de tir + 2 pour les Mûmakil)* |
 | **Jetons classe/mode** 🔴 mêlée | 16 |
 | **Jetons classe/mode** 🟢 mêlée | 6 |
 | **Badges Faction** *(posés systématiquement)* | 25 — **14 au Bien, 11 au Mal** *(D140/D141 : le Rohan passe de 8 à 6, Khand de 0 à 2 — total inchangé)* |
@@ -304,15 +308,15 @@ Sa figurine, à pied, est **posée à côté** du plateau du **même éored qu'�
 | **Figurines porte-étendard** | 12 |
 | Plateaux d'infanterie (4 figurines) | 32 |
 | Plateaux de cavalerie (3 figurines) | 23 |
-| Socles 65 mm | 6 — Roi-Sorcier, Troll, 2 Mûmakil, 2 Auriges |
-| Compteurs de PV | 6, montant jusqu'à **8** *(le Mûmakil ; l'Aurige en a 3, le Troll 4, le Roi-Sorcier 6)* |
+| Socles 65 mm | 7 — Roi-Sorcier, Troll, 2 Mûmakil, 3 Auriges |
+| Compteurs de PV | 7, montant jusqu'à **8** *(le Mûmakil ; l'Aurige en a 3, le Troll 4, le Roi-Sorcier 6)* |
 | **Jetons de Pouvoir** *(D133, D152)* | une trentaine par camp, sans piste |
 | **Dés de bataille** *(D133)* | 6 par camp — face Pouvoir : **Rune de Gandalf** au Bien, **Œil de Sauron** au Mal |
-| **Total** | **61 unités, 203 figurines** *(hors Éowyn et Merry)* |
+| **Total** | **62 unités, 204 figurines** *(hors Éowyn et Merry)* |
 
 **Stock Azaogames livré :** 30 🔵 mêlée · 18 🔴 mêlée · 27 🟢 distance · 27 🟢 mêlée. Il couvre l'ensemble, au plus juste sur le 🔴 mêlée (18 pour 16).
 
-Aucun jeton 🔵 distance : depuis D125, **toutes les unités de tir du jeu sont 🟢, à 2 dés**. La portée dépend du type (D132) — **1–4 à pied, 1–3 à cheval**. Au Pelennor : 10 unités de tir à pied (4 Rangers, 2 Pisteurs, 2 Archers orientaux, 2 Archers du Harad) et 6 montées (4 Éclaireurs, 2 Pillards de Khand).
+Aucun jeton 🔵 distance : depuis D125, **toutes les unités de tir du jeu sont 🟢, à 2 dés**. La portée dépend du type (D132) — **1–4 à pied, 1–3 à cheval**. Au Pelennor : 10 unités de tir à pied (4 Rangers, 2 Pisteurs, 2 Archers orientaux, 2 Archers du Harad) et 5 montées (3 Éclaireurs, 2 Pillards de Khand).
 
 **Dimensionner la réserve de Pouvoir** (D133) : un camp encaisse de l'ordre de 3 points de Pouvoir par round, plus 2 forfaitaires — environ 5 par round. Sans plafond de réserve et avec 6 achats possibles dans le même tour (~18 points), il faut pouvoir en tenir une trentaine. *(D152 : la piste graduée un temps envisagée n'est pas utilisée, la réserve se tient en jetons.)*
 
@@ -320,7 +324,7 @@ Aucun jeton 🔵 distance : depuis D125, **toutes les unités de tir du jeu sont
 
 **Les Auriges de Khand comptent comme de la Cavalerie** (D127) pour les activations et les cartes d'ordre, bien qu'ils soient sur socle 65 mm avec compteur de PV.
 
-**Le Mûmakil voit tout et est vu de tous** (D138) : la ligne de vue entre un Mûmakil et n'importe quelle unité est toujours dégagée, dans les deux sens, quelles que soient les unités interposées. Règle générale, écrite dans `[[Terrain]]` §2 — rappelée ici parce qu'elle se pose à chaque partie du Pelennor, les deux bêtes étant en ligne de mire de tout le champ de bataille.
+**Le Mûmakil voit tout et est vu de tous** (D138) : la ligne de vue entre un Mûmakil et n'importe quelle unité est toujours dégagée, dans les deux sens, quelles que soient les unités interposées. Règle générale, écrite dans `[[Terrain]]` §2 — rappelée ici parce qu'elle se pose à chaque partie du Pelennor, les deux bêtes étant en ligne de mire de tout le champ de bataille. Il en va de même du **Roi-Sorcier sur l'ombre ailée**, qui vole : la ligne de vue d'une unité dotée de [Vol X] est toujours dégagée, dans les deux sens (D207).
 
 **La charge du Mûmakil ne subit pas de riposte** (D139) : `[Charge écrasante]` se résout en **phase de mouvement**, pas en combat. Confirmé au Playtest #5 — le texte de `[[Regles_Speciales]]` le disait déjà, il est rappelé ici pour la table.
 
@@ -334,9 +338,11 @@ Aucun jeton 🔵 distance : depuis D125, **toutes les unités de tir du jeu sont
 - ~~**Plafond de 6 dés (D134)**~~ — **déclenché une fois** au Playtest #5, conformément au seul cas prévu. Aucune combinaison oubliée.
 - ~~**Temps de mise en place**~~ — **mesuré à 1 h** au Playtest #5 pour les 61 unités, jugé acceptable. **Condition à tenir en P15 :** les unités doivent être sorties et **déjà disposées sur leurs plateaux de mouvement** avant l'arrivée des joueurs.
 - **Aides de jeu jamais éprouvées par un tiers.** Le Playtest #5 ne les a pas utilisées — le concepteur connaît le jeu par cœur. Les deux écarts de lecture de la partie (barème de victoire militaire, double mécanique d'[Armure]) suggèrent qu'elles portent une vraie charge. À faire relire par un joueur avant l'impression de P11b.
-- **Tarif de la sauvegarde conférée par badge** — ouvert par D143, voir `[[Regles_Points]]` §8 point 4. Concerne deux unités du scénario, sans incidence sur l'équilibre par Section.
+- ~~**Tarif de la sauvegarde conférée par badge**~~ — ouvert par D143, **reporté à la V2 par D206**, voir `[[Regles_Points]]` §8 point 4. Concerne deux unités du scénario.
 
 ---
+
+*Version : 1.14 — Phase 1 — 2026-11-29. **D201 et D202 répercutés** (rédigés les 20-21/10, ils n'avaient pas atteint le dépôt ; les rosters imprimés v1.1 les portaient déjà) : tous les coûts au barème D196-D197 ; un Éored d'éclaireur devient un Éored de cavalier, Khand aligne un troisième Aurige ; les quatre [Férocité] coûtent 1 point chacun et se répartissent parmi cinq unités. §3.3 : **198 / 201**, fronts 60 / 60, 62 / 66, 76 / 75. §1, §3, §4.2 et §7 mis à jour (32 unités au Mal, 62 au total, 7 socles 65 mm). §7 : rappel de ligne de vue étendu au Roi-Sorcier (D207). §8 : tarif des forfaits [Armure] reporté à la V2 (D206).*
 
 *Version : 1.13 — Phase 1 — 2026-10-23. **Précision de forme, sans numéro D (choix d'Emmanuel, P11b.3)** : §6, seuils de Décapitation explicités (3/4 pour le Bien, 4/6 pour le Mal) ; si les deux camps les atteignent, le point ne va à personne, ce qui garde les 8 points exclusifs. Relevé en refaisant la fiche de scénario.*
 

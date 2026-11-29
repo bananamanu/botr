@@ -2,14 +2,16 @@
 projet: "Batailles de la Terre du Milieu"
 type: "livret"
 phase: "P14d"
-statut: "en-cours"
-date_maj: "2026-10-22"
+statut: "fige"
+date_maj: "2026-11-29"
 tags: [BdTdM, type/livret]
 version: "0.3"
 ---
 
 # Batailles de la Terre du Milieu — Livret Factions
 
+> **Référence figée de la v0.15 (D204).** Ce livret n'est plus mis à jour, sauf corrections de forme ; sa mise en page reprendra en V2, sur les profils refondus.
+>
 > Conventions d'écriture, frontières avec les autres livrets et glossaire : [[00_Conventions_et_glossaire]].
 
 ## Comment lire ce livret
@@ -147,7 +149,7 @@ La Garde du Roi se joue à pied ou à cheval : choisissez l'une des deux version
 
 ---
 
-## Le Gondor et ses fief
+## Le Gondor et ses fiefs
 
 Le Gondor est le royaume des Dúnedain du Sud, héritiers de Númenor. Depuis des siècles, Minas Tirith, la Cité Blanche, monte la garde face au Mordor, de l'autre côté de l'Anduin, et ses soldats n'ont jamais connu de longue paix. Autour de la Cité s'étendent les fiefs du royaume, dont les seigneurs lèvent leurs propres troupes quand vient l'appel : Dol Amroth et ses chevaliers à l'étendard du cygne, Lossarnach, le Lamedon et d'autres encore. Les Rangers veillent sur les terres perdues de l'Ithilien, et du Nord descendent parfois les Dúnedain, les Rôdeurs, parents lointains des hommes du Gondor.
 
@@ -601,6 +603,8 @@ Les Orientaux n'ont pas de Leader nommé.
 **Options :** figurine avec bannière +1
 
 ---
+
+*Version : 0.3 (figée) — 2026-11-29. Référence figée de la v0.15 (D204) : statut « figé », encadré en tête. Coquille corrigée, sans numéro D : « Le Gondor et ses fiefs ». Aucun profil ni coût touché.*
 
 *Version : 0.3 — 2026-10-22. Éored d'éclaireur passé de {BLEU} Standard à {VERT} Légère, conformément à D125 (toutes les unités de tir du jeu sont vertes) ; l'erreur venait de `Rohan.md`, corrigé dans la même passe. Coût inchangé.*
 

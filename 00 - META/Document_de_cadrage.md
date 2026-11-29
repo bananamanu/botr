@@ -3,9 +3,9 @@ projet: "Batailles de la Terre du Milieu"
 type: "meta"
 phase: "1"
 statut: "en-cours"
-date_maj: "2026-10-20"
+date_maj: "2026-11-29"
 tags: [BdTdM, type/meta, statut/en-cours]
-version: "1.80"
+version: "1.81"
 ---
 
 # Document de cadrage du projet
@@ -71,10 +71,10 @@ Figurines MESBG, collection très complète.
 
 1. **Priorité à la fluidité et à l'accessibilité** : les règles ne doivent jamais ralentir le jeu ni demander de consulter un livre en pleine partie. Contrainte forte : les joueurs sont expérimentés mais de moins en moins à l'aise avec les systèmes complexes — toute règle qui génère une question à chaque résolution est à réviser.
 2. **Émotion et narration avant la profondeur tactique** : privilégier les moments marquants (charge des Rohirrim, duel Éowyn/Roi-Sorcier) plutôt que l'optimisation. Conditions de victoire narratives, propres à chaque scénario, fidèles au texte de Tolkien (pas aux films).
-3. **Identité lisible au plateau avant identité écrite au profil** : classe (couleur = nombre de dés), type (forme et taille du socle) et mode (token mêlée/distance) se lisent sans consulter de fiche. Le profil d'unité ne porte plus que l'exception à ce socle commun — un badge, au maximum deux (Faction et un second parmi Spéciale/Élite/Légende) — jamais la règle de base elle-même.
+3. **Identité lisible au plateau avant identité écrite au profil** : le profil (livret Factions) fixe la classe, le type et le mode d'une unité ; en jeu, le jeton classe/mode les rappelle d'un coup d'œil (couleur = classe = nombre de dés, symbole = mode) et le socle montre le type (D152). Au-delà, le profil ne porte que l'exception à ce socle commun — un badge Faction, une bannière, un Leader — jamais la règle de base elle-même. *(Reformulé le 29/11 : le texte d'août faisait lire le type au socle et comptait encore les badges Spéciale/Élite/Légende, disparus depuis — D152, D198.)*
 4. **Lisibilité sur la table** : l'état du jeu doit être lisible d'un coup d'œil. Jetons acceptés pour PV et effets temporaires, jamais pour les règles permanentes.
 5. **Scalabilité par le format, pas par la complexité** : un même socle de règles doit fonctionner en Escarmouche, Normal et Épique — on ajuste le nombre d'unités et la taille de table, jamais la complexité des règles de base.
-6. **Asymétrie assumée, portée par une signature unique** : chaque peuple se joue différemment, mais cette différence tient dans **une seule règle de Faction**, imprimée une fois pour tout le roster (trait de peuple, pas un marqueur à poser), plutôt que dans une prolifération de règles bespoke par unité. L'équilibre se fait par la diversité de cette signature d'un peuple à l'autre, pas par la similitude des profils.
+6. **Asymétrie assumée, portée par une signature unique** : chaque peuple se joue différemment, mais cette différence tient dans **une seule règle de peuple, portée par le badge Faction** — outil optionnel et ciblé, posé sur les seules unités qui en ont l'usage (P8, D097/D098) — plutôt que dans une prolifération de règles bespoke par unité. L'équilibre se fait par la diversité de cette signature d'un peuple à l'autre, pas par la similitude des profils.
 7. **Minimalisme des règles de terrain** : le terrain crée de la tension, pas de la complexité. Chaque type de terrain a un effet simple et mémorable.
 8. **La simplification radicale comme réflexe, pas comme exception** : à trois reprises dans ce projet (bascule vers la taxonomie visuelle au Playtest #2, collapse du système de badges au Playtest #3), la même alerte est venue du même endroit — la charge cognitive à la table, ressentie jusque dans le chef du concepteur en solo. Quand les règles s'empilent au point de dépasser sa propre limite, ce n'est pas un signal à documenter davantage : c'est un signal à couper. Ce principe prime sur tous les autres en cas de conflit — y compris sur le principe 6, si une signature de peuple s'avérait un jour de trop.
 
@@ -96,7 +96,7 @@ Divisé verticalement en 3 sections (Gauche / Centre / Droite), quel que soit le
 
 ### Dés
 
-6 faces : Épées croisées (1 touche en mêlée), Épée (1 touche en mêlée, sauf unité Faible), Arc (1 touche à distance), Drapeau (retraite), Couronne (capacité spéciale), **Pouvoir** (échec universel par défaut, D001 — deux exceptions croissantes en V1/Phase 2, voir §5.2).
+6 faces : Épées croisées (1 touche en mêlée), Épée (1 touche en mêlée, sauf unité Faible), Arc (1 touche à distance), Drapeau (retraite), Couronne (capacité spéciale), **Pouvoir** (échec par défaut, D001, sauf règle d'unité qui l'exploite, comme [Peur X] ou [Poison]).
 
 Chaque camp dispose de **ses propres dés** (D133) : la face Pouvoir y porte la **Rune de Gandalf** au Bien et l'**Œil de Sauron** au Mal. La face se nomme **Pouvoir** dans tous les documents de règles (D148, ex-Arcane). Au-delà de son effet éventuel, **chaque Pouvoir obtenu rapporte 1 point de Pouvoir** à son camp ([[Regles_Base]] §5.6).
 
@@ -114,6 +114,8 @@ Une attaque ne lance **jamais plus de 6 dés**, tous modificateurs confondus (D1
 
 Pas de distinction Infanterie standard/élite par le nombre de figurines ou la base (cohérent avec le principe 3 : la différenciation élite/standard passe par le profil, pas par l'effectif).
 
+Le type, la classe et le mode d'une unité sont donnés par son **profil** (livret Factions) ; le **jeton classe/mode** les rappelle en jeu. Le plateau de mouvement n'a aucune valeur de règle (D152).
+
 ---
 
 ## 5. Axes d'adaptation — BLv2 vers la Terre du Milieu
@@ -122,27 +124,29 @@ Pas de distinction Infanterie standard/élite par le nombre de figurines ou la b
 
 - [x] Système de commandement : deck de cartes C&C (cartes de section + Tactiques). En Épique (3v3), chaque joueur contrôle une Section (Gauche/Centre/Droite) plutôt qu'une armée nommée — pas de sous-force nominative par joueur (D016). Voir `[[Cartes_Commandement]]`.
 - [x] Dés : reprise des faces BLv2 (mêlée/tir/retraite/capacité/miss), stabilisées depuis la refonte taxonomie (D059/D060, suppression de la double-touche)
-- [x] Types d'unités : Infanterie, Cavalerie, Créature définis et éprouvés (Playtest #3) ; Chars et Artillerie définis mais **hors périmètre V1** (aucun porteur actif)
-- [x] Règle Faible (dernière figurine), Contre-attaque universelle, Avance et Poursuite
-- [x] Règles spéciales de base : [Armure X], [Protection X], [Férocité], [Mobilité X]
+- [x] Types d'unités : Infanterie, Cavalerie, Créature définis et éprouvés (Playtest #3) ; **Char** en V1 avec l'Aurige de Khand, qui compte comme Cavalerie pour tout (D183) ; Artillerie définie mais **hors périmètre V1** (aucun porteur)
+- [x] Règle Faible (dernière figurine), riposte universelle (ex-contre-attaque, D158), Avance et Poursuite
+- [x] Règles spéciales de base : [Armure] (sauvegarde unique, D143), [Protection] (D193), [Férocité], [Mobilité X]
 - [x] Formats Escarmouche / Normal / Épique — Normal testé au Playtest #1, Épique (6 joueurs, 3v3) testé au Playtest #3
 - [x] **Cas Mûmakil** : règle et gabarit mécanique dédiés (D079, `02 - Factions/Harad.md`). Gabarit physique (plateau 65 mm) en cours de fabrication — suivi en §6, production.
 
 ### 5.2 Priorité moyenne — Héros et monstres avancés
 
-- [ ] Règles des héros à développer : une ébauche de structure a déjà été explorée ailleurs, à formaliser et adapter ici — valeur de commandement modulable, distinction Standard/Majeur (posée en cadrage 5)
-- [x] [Peur] de base — **passée en V1** avec [Peur X] (D033, déclenchée par la face Arcane). [Terreur] (version renforcée, X élevé) reste en Phase 2 pour Nazgûl, Trolls majeurs, Roi-Sorcier.
-- [ ] Monstres avancés : vol (Fell Beasts), piétinement en zone (Mûmakil/Trolls)
+- [x] Héros en V1 sous la forme des **Leaders** : Destin, statut de Général (main de commandement), coût 1 + Destin, +3 s'il est Général (D172-D179, D197). Les héros nommés au-delà — cartes de héros dans un deck par camp — passent à la V2 (D203).
+- [x] [Peur] de base — **passée en V1** avec [Peur X] (D033, déclenchée par la face Arcane). [Terreur], créée en D094, est supprimée par D185 : le Roi-Sorcier porte [Peur 2].
+- [x] Monstres avancés : vol avec [Vol X] (D186), ligne de vue des volants toujours dégagée (D207) ; charge à travers les unités avec [Charge écrasante] du Mûmakil (D200). Les autres monstres attendent la V2.
 
 > 🎲 **Note de design — De la « magie » à la couche Leadership**
 > Pas de système de sorts en V1 (D001). La piste n'est plus une magie légère mais une **couche Leadership** fondée sur la face **Arcane** (D034) : les héros (Phase 2) exploiteront les Arcanes pour activer des **manœuvres spéciales**, dans l'esprit **Espoir** (Bien — Rune de Gandalf) / **Désespoir** (Mal — Œil de Sauron) déjà pressenti dès la v1.0 de ce document. Premier jalon déjà en V1 : la règle **[Peur X]** (D033, Troll du Mordor), où les Arcanes d'une unité comptent comme des Drapeaux au lieu d'un échec. Points à résoudre en Phase 2 : dé-randomiser l'accès des héros à l'Arcane (un commandement qui « rate » sur un mauvais jet sonne faux — piste : bonus par-dessus le rôle normal du héros, ou génération fiable d'Arcane), et arbitrer la propriété de l'Arcane quand une unité [Peur] et un héros l'exploitent tous deux.
+>
+> 🔄 **Devenu en V1 (bilan du 29/11).** La couche Leadership a pris la forme de la **réserve de Pouvoir** (D133, renommée D148) : chaque Pouvoir obtenu rapporte un point, dépensé pour activer des unités supplémentaires. La face Arcane s'appelle Pouvoir (D148). Les manœuvres propres aux héros passent aux cartes de héros de la V2 (D203).
 
 ### 5.3 Priorité basse — Contenu et scénarios
 
 - [x] Peuples à couvrir en V1 : **Gondor et ses fiefs**, **Rohan**, **Khand**, **Mordor** (`02 - Factions/Mordor.md`, D036), **Orientaux** (`02 - Factions/Orientaux.md`, ex-Easterling D038, renommé D072) et **Harad** (`02 - Factions/Harad.md`, D078) — **les 6 rosters sont désormais re-exprimés sous le système de badges collapsés (D080/D081, P7c).**
-- [ ] Scénarios : Pelennor comme référence Épique, autres affrontements en Normal/Escarmouche
+- [x] Scénarios : Pelennor comme référence Épique (`[[Pelennor_Epique]]`, D115-D124, D201-D202) ; les autres affrontements passent à la V2 (sièges, Gouffre de Helm)
 - [x] Construction d'armée : valeurs en points par unité — barème matriciel complet (`[[Regles_Points]]`), les 6 rosters chiffrés
-- [ ] Construction d'armée : valeurs en points pour les héros (dépend des règles de héros, Phase 2)
+- [x] Construction d'armée : valeurs en points des Leaders (D197). La construction libre sur budget de points passe à la V2.
 
 ---
 
@@ -160,7 +164,7 @@ Refonte complète du socle de règles, déclenchée par l'échec de l'objectif *
 - **P6** — Composants visuels (plateaux de mouvement colorés, tokens de mode).
 - **P7** — **Playtest #3** (D080-D084) : taxonomie visuelle validée sans réserve, mais empilement de badges jugé trop lourd même en solo par le concepteur → **collapse du système de badges** (D080/D081) : Faction devient un trait de peuple sans marqueur, badge secondaire plafonné à 1. Répercuté dans les 3 documents de règles et les 6 rosters (**P7c**, D085), puis réécriture de ce document (**P7d**, ce chantier).
 
-### Jalon actuel — Verrouillage v1.0 jouable (18/08)
+### Jalon — Verrouillage v1.0 jouable (18/08) — atteint
 
 Revue de finalisation : cohérence croisée entre la grille de règles, le glossaire, le barème de points, les 6 rosters et les composants physiques ; ce document à jour ; aucun renvoi cassé entre fichiers. Marque la fin de la Phase 1 (fondations) et l'ouverture de la Phase 2 (héros).
 
@@ -179,16 +183,22 @@ Le socle mécanique est acquis (P1-P8). Ce qui reste n'est plus de la conception
 
 **Après**
 - **P13 (20/09)** — **correctifs issus du playtest.** *Terminé (D136-D143)* : compte-rendu `[[Playtest5_Compte-rendu]]` rédigé, puis huit décisions répercutées. La plus lourde est **D143** — [Armure X] supprimée, mécanique de sauvegarde unique — qui aligne le dépôt sur la version réellement jouée et validée à la table. Ordre de bataille retouché sur les deux Sections droites (D140/D141), totaux **183 Bien / 186 Mal**, parité par Section préservée. **Aucun playtest supplémentaire n'est prévu avant la convention** : arbitrage d'Emmanuel, le système est mûr.
-- **P14 (10-17/10)** — **corpus joueur**, sur le modèle Fantasy Flight : un **livret de règles** (lecture linéaire, ~12 pages, jamais rouvert en jeu), un **livret de référence** (entrées alphabétiques, consultation à la table, couvre tout le système) et un **livret de scénario** séparé pour le Pelennor. *Amendé par D146 : quatre livrets — règles (P14a, découpé en P14a.1 à P14a.8 du 24/09 au 10/10), référence (P14b), scénario (P14c) et **Factions** (P14d, 20/10) — dans `08 - Livret/`.* Écrits dans un corpus parallèle — les documents de conception ne sont pas amputés de leurs justifications — et exportés en **ODT** pour mise en page sous Scribus.
-- **P11b (20/10)** — aides de jeu finalisées et imprimées : A4 recto/verso des 27 profils du scénario, aide commune, fiche « joueur Centre », fiche de scénario.
-- **P15 (24/10)** — vérification matérielle, mise en place chronométrée, briefing joueurs.
+- **P14 (10-17/10)** — **corpus joueur**, sur le modèle Fantasy Flight : un **livret de règles** (lecture linéaire, ~12 pages, jamais rouvert en jeu), un **livret de référence** (entrées alphabétiques, consultation à la table, couvre tout le système) et un **livret de scénario** séparé pour le Pelennor. *Amendé par D146 : quatre livrets — règles (P14a, découpé en P14a.1 à P14a.8 du 24/09 au 10/10), référence (P14b), scénario (P14c) et **Factions** (P14d, 20/10) — dans `08 - Livret/`.* Écrits dans un corpus parallèle — les documents de conception ne sont pas amputés de leurs justifications — et exportés en **ODT** pour mise en page sous Scribus. *Bilan : livrets de règles (P14a) et de référence (P14b) mis en page sous Scribus le 26/10 ; livret Factions figé en v0.3 sans mise en page (D204) ; pas de livret de scénario, `[[Pelennor_Epique]]` et la fiche de scénario en tiennent lieu (D205).*
+- **P11b (20/10)** — aides de jeu finalisées et imprimées : A4 recto/verso des 27 profils du scénario, aide commune, fiche « joueur Centre », fiche de scénario. *Fait le 23/10, à la charte des livrets, avec les rosters Bien et Mal (D201-D202).*
+- **P15 (24/10)** — vérification matérielle, mise en place chronométrée, briefing joueurs. *Sans objet : le 26/10, la partie de convention a été annoncée comme probablement annulée (deux absents).*
 
 Le Pelennor n'est qu'une des parties prévues sur les trois jours de convention : aucun scénario secondaire n'est à produire, mais le **temps de mise en place** devient un enjeu à part entière.
 
-- ~~**Cartes de commandement par faction**~~ — **abandonnées (D111)** : hors périmètre, même avec le report de la convention.
+- ~~**Cartes de commandement par faction**~~ — **abandonnées (D111)** : hors périmètre, même avec le report de la convention. *Rouvert pour la V2 par D203 : un deck par camp, avec cartes de héros.*
 
 > ⚠️ **Point ouvert**
 > Piste évoquée par Emmanuel (2026-08-15) : simplifier encore davantage en **abandonnant purement et simplement le badge Faction**, l'identité de peuple reposant alors sur les seuls badges Spéciale/Élite/Légende et sur les figurines elles-mêmes. Non tranché — cohérent avec le principe 8 (§3) si la charge résiduelle du trait de peuple se confirme comme un frein à l'usage. À évaluer en Phase 2, sans revenir sur le collapse déjà acté (D080/D081) tant que ce n'est pas décidé.
+>
+> 🔄 **Transféré à la V2 (29/11)** : le sort du badge Faction est à l'ordre du jour de la session d'arbitrage (`BdTdM_V2_synthese_reflexions.md` §13).
+
+### Clôture de la v0.15 et suite — V2
+
+La v0.15 se clôt le 29/11 avec le solde de la dette documentaire (D201-D207). La suite est décrite dans `BdTdM_V2_synthese_reflexions.md` (rév. 3) : quatre chantiers — identité des peuples, sièges, mode Solo, deck par camp et cartes de héros — une piste de bannières de régiment imprimées en 3D, une feuille de route encore à approuver, et une session d'arbitrage pour trancher les questions ouvertes avant toute production.
 
 ---
 
@@ -444,6 +454,13 @@ Le Pelennor n'est qu'une des parties prévues sur les trois jours de convention 
 | 198 | 2026-10-19 | **P14d — Le badge Légende est supprimé ; la Garde du Roi garde [Inébranlable ∞] seule.** À pied 7 (brut 19 + 6 = 25), à cheval 9 (brut 23 + 6 = 29), sans option. `[[Rohan]]` §3, livret Factions. | Choix d'Emmanuel. Le retrait du badge Légende, annoncé depuis le 24/09 (glossaire v0.5), n'avait pas été acté dans les documents de conception ; il l'est ici. [Inébranlable ∞] suffit à l'identité de la pièce (les compagnons qui ne cèdent pas un pas) sans réintroduire un dé de plus hors barème. Aucune incidence sur le Pelennor, où la Garde du Roi n'est pas alignée. |
 | 199 | 2026-10-19 | **P14d — Livret Factions : une fiche par unité.** Six chapitres (Rohan, Gondor et ses fiefs, Mordor, Harad, Khand, Orientaux) ; chacun donne l'identité du peuple, sa règle de badge Faction et ses porteurs, ses Leaders (Général, Destin, coût), puis une fiche par unité : type, classe, mode, coût de base, options et, pour les pièces uniques, règles propres écrites en entier. Profils de même valeur regroupés (Bande d'orques du Mordor et du Morannon). L'Aurige porte « [Peur 1 contre les unités vertes] » (note de D183). `08 - Livrets/Livret_Factions.md` v0.1. | Choix d'Emmanuel (fiche par unité plutôt que tableau par peuple), plus agréable à mettre en page dans Scribus. **Pelennor recalculé aux barèmes D196-D197** : Bien 195, Mal 194 ; Gauche du Bien / Droite du Mal 60 / 60, Centre 62 / 66, Droite du Bien / Gauche du Mal 73 / 68. Le rééquilibrage par Section est renvoyé à P11b.4 et P14c. |
 | 200 | 2026-10-20 | **P14d — [Charge écrasante] : chaque Pouvoir donne, au choix, 1 touche ou 1 Drapeau.** Le camp qui contrôle le Mûmakil choisit pour chaque Pouvoir : 1 touche, ou 1 Drapeau de plus au titre de [Peur 1] intrinsèque. Jamais les deux. `[[Harad]]` §3, `[[Regles_Speciales]]` §4b, livret Factions. | Décision d'Emmanuel. Le texte faisait toucher le Pouvoir (« inflige aussi une touche », D089) sans dire si la [Peur 1] des Créatures s'y ajoutait, contrairement à [Poison] où le Pouvoir touche et déclenche la règle de l'attaquant. Le choix évite le cumul et laisse au joueur l'arbitrage entre tuer et repousser. Coût du Mûmakil inchangé. |
+| 201 | 2026-10-20 | **P11b.4 — L'équilibre du Pelennor aux barèmes D196-D197 est conservé tel quel : 195 Bien / 194 Mal.** Aucune unité, aucun badge ni aucune bannière ne bouge. Fronts (Bien / Mal) : Aragorn / Harad 60 / 60, Dol Amroth / Mordor 62 / 66, Rohan / Khand et Orientaux 73 / 68. Clôt le rééquilibrage renvoyé à P11b.4 et P14c par D199. Les rosters imprimés ne portent aucun coût. Amendé dès le lendemain par D202 sur le front du Rohan. *(Consignée le 29/11 : rédigée le jour même, l'entrée n'avait pas atteint le dépôt.)* | Décision d'Emmanuel, parmi trois pistes de retouche par front (options du Rohan ou retrait d'un éclaireur ; options partagées au Centre). Le total global reste à 1 point ; les deux écarts de Section se compensent d'un camp à l'autre et le système est jugé mûr, sans playtest avant la convention. |
+| 202 | 2026-10-21 | **P11b.4 — Front du Rohan retouché : un Éored d'éclaireur devient un Éored de cavalier sans option ; Khand aligne un troisième Aurige, sans badge.** Rohan 76 (10 unités), Khand et Orientaux 75 (14 unités). Pelennor à **198 Bien / 201 Mal** : Aragorn / Harad 60 / 60, Dol Amroth / Mordor 62 / 66, Rohan / Khand et Orientaux 76 / 75. Les quatre [Férocité] se répartissent désormais parmi cinq unités. 32 unités au Mal, 62 au total. `[[Pelennor_Epique]]` v1.14, rosters v1.1 (imprimés). Amende D201 sur le front du Rohan. *(Consignée le 29/11 : rédigée le jour même, l'entrée n'avait pas atteint le dépôt.)* | Choix d'Emmanuel. Réduire l'écart de flanc à 1 point sans toucher au Centre. Un badge Faction sur l'Aurige a été écarté : D070 l'exclut de [Mercenaire], seul corps régulier de Khand. |
+| 203 | 2026-10-27 | **V2 — Un deck de commandement par camp, dans lequel on mélange les cartes de héros, sur le modèle de *La Bataille de Hoth*.** Rouvre D111 (cartes de commandement par faction hors périmètre), pour la V2. Production : **une seule commande Azao Games** (jetons manquants, jetons V2, deck), après de nombreux playtests ; d'ici là, jetons et cartes imprimés maison. Le râtelier Épique (options R1, R2, R3) et le rattachement des cartes de héros restent ouverts, renvoyés à la session d'arbitrage V2. `BdTdM_V2_synthese_reflexions.md` §9 et §10. | Choix d'Emmanuel (architecture A de la synthèse V2). D111 écartait les cartes par faction faute de temps avant la convention, non sur le fond. La commande unique évite de payer deux fois des composants que les playtests de la V2 feront encore bouger. |
+| 204 | 2026-10-28 | **La mise en page Scribus du livret Factions v0.15 est abandonnée ; `Livret_Factions.md` v0.3 et son ODT (vérifié le 26/10) sont figés comme référence v0.15.** Seules les corrections de forme y sont admises (« fiefs », 29/11). Le gabarit `livret-factions.sla` est conservé pour la V2. `BdTdM_V2_synthese_reflexions.md` §11. | Choix d'Emmanuel. Le chantier A de la V2 va refondre les profils : mettre en page des fiches appelées à changer serait du travail perdu. La partie de convention, qui fixait l'échéance, est probablement annulée. |
+| 205 | 2026-11-29 | **Pas de livret de scénario pour la v0.15 : `[[Pelennor_Epique]]` et la fiche de scénario (aide de jeu 4) en tiennent lieu.** Amende D146 pour la v0.15 : le corpus joueur compte trois livrets (règles, référence, Factions) et la fiche. Le livret de scénario est renvoyé à la V2 (sièges, Pelennor en deux actes envisagé). | Choix d'Emmanuel parmi deux options (produire le livret maintenant, ou acter la fiche). La fiche de scénario, refaite en P11b.3, porte déjà ce que les joueurs consultent à la table (déploiement, huit points de victoire) ; un livret aurait dupliqué un scénario que la V2 doit refondre. |
+| 206 | 2026-11-29 | **Le tarif des deux forfaits à +2 brut qui achètent [Armure] ([Discipline de cohorte], Elladan) n'est pas recalculé en v0.15 : la question passe à la V2.** Clôt pour la v0.15 `[[Regles_Points]]` §8 point 4 et le point ouvert correspondant de `[[Pelennor_Epique]]` §8. | Choix d'Emmanuel parmi deux options (recalculer maintenant depuis le brut de matrice, ou reporter). Le sort de [Discipline de cohorte] et du badge Faction est à l'ordre du jour de la session d'arbitrage V2, et les profils seront refondus (chantier A) : recalculer un tarif qui peut disparaître serait du travail perdu. L'impact reste limité à deux unités du Pelennor, sans playtest pour le mesurer. |
+| 207 | 2026-11-29 | **La ligne de vue entre une unité dotée de [Vol X] et n'importe quelle unité est toujours dégagée, dans les deux sens**, comme celle du Mûmakil (D138). Seul porteur aujourd'hui : le Roi-Sorcier sur l'ombre ailée. Amende D138, qui en faisait la seule exception de ce type. Clôt les deux points ouverts « Phase 2 » de `[[Terrain]]` — la traversée était déjà réglée par [Vol X] (D186). `[[Terrain]]` §2, `[[Regles_Speciales]]` §4b, livret de référence (*Ligne de vue*, *Vol X*), livret de règles (ch. 7). | Choix d'Emmanuel parmi deux options (ligne de vue normale, ou exception comme le Mûmakil). [Vol X] ne disait rien de la vue. Une bête ailée qui plane au-dessus du champ de bataille voit et se voit comme l'oliphant : une seule exception pour les deux grandes créatures reste mémorisable. La règle porte sur le mot-clé, comme D186 : un futur Nazgûl volant la suivra. |
 
 ---
 
@@ -495,6 +512,8 @@ Le Pelennor n'est qu'une des parties prévues sur les trois jours de convention 
 *Version : 1.42 — Phase 1 — 2026-08-16. **Revue de finalisation « Verrouillage v1.0 jouable » — corrections croisées.** Trois écarts trouvés par grep systématique du dépôt : **(1)** lien `[[Document de cadrage]]` (espaces) corrigé en `[[Document_de_cadrage]]` (nom réel du fichier) dans 8 documents vivants (`Regles_Base`, `Regles_Speciales`, `Regles_Points`, `Terrain`, `Cartes_Commandement`, `Gondor_et_Fiefs`) plus 2 documents historiques (`Playtest1_Avant-garde_sur_le_Pelennor`, `Playtest1_Compte-rendu`, sans bump de version — documents historiques non retouchés au fond) — lien mort depuis la création du projet, non détecté faute d'audit systématique. **(2)** §4 (table Unités) et §7 (Terminologie) corrigés : « Infanterie 6 fig. » → **4 fig.**, désynchronisé du rebase de durabilité D064 (P3) — seuls §3 et §6 avaient été révisés à P7d. **(3)** En-tête « Aligné sur » de 5 des 6 rosters (Gondor, Rohan, Khand, Mordor, Harad) rafraîchi vers les versions réelles post-P7c de `Regles_Base`/`Regles_Speciales`/`Regles_Points` (v0.13/v0.27/v0.24) — seul Orientaux était déjà à jour. Aucune décision mécanique, aucun impact sur les coûts ou les règles — corrections de forme uniquement. **Jalon « Verrouillage v1.0 » clos : grille ↔ glossaire ↔ points ↔ 6 rosters ↔ cadrage cohérents, aucun renvoi cassé restant.***
 
 *Version : 1.41 — Phase 1 — 2026-08-15. **Corrections de relecture sur P7d.** §4 : description des faces de dés corrigée (« 1-2 touches » sur Épées croisées/Cible était un résidu de l'ancienne règle de double-touche, supprimée depuis D060 — désormais 1 touche par face, cohérent avec `[[Regles_Base]]`). §4 : point ouvert critique Mûmakil supprimé — traité depuis D079 (refonte Mûmakil/Furie, `02 - Factions/Harad.md`). §5.1/5.3 : cases à cocher mises à jour pour refléter l'état réel du projet (cœur de règles, formats, points par unité tous acquis ; seuls les héros et la rédaction du scénario Pelennor restent ouverts). Aucune décision mécanique — pas de numéro D.*
+
+*Version : 1.81 — Phase 1 — 2026-11-29. **Solde de la dette documentaire (clôture de la v0.15).** **D201** et **D202** rétablies : rédigées les 20 et 21/10 (équilibre du Pelennor, puis front du Rohan retouché à 198 / 201), elles n'avaient pas atteint le dépôt. **D203** : deck par camp avec cartes de héros pour la V2, commande Azao unique. **D204** : livret Factions figé en v0.3. **D205** : pas de livret de scénario en v0.15. **D206** : tarif des forfaits [Armure] reporté à la V2. **D207** : ligne de vue des volants toujours dégagée. §3 (principes 3 et 6), §4, §5 et §6 remis à jour ; `.gitignore` et chemins d'images des trois .sla repris (sans numéro D) : renvois « Phase 2 » périmés soldés, feuille de route close avec un renvoi vers la synthèse V2. Fichiers touchés : `[[Pelennor_Epique]]` v1.14, `[[Terrain]]` v0.8, `[[Regles_Points]]` v0.43, `[[Regles_Speciales]]` v0.45, livret de référence v0.4, livret de règles v0.17, `Livret_Factions.md` v0.3 (figé, « fiefs »).*
 
 *Version : 1.80 — Phase 1 — 2026-10-20. **D200** : [Charge écrasante], Pouvoir au choix touche ou Drapeau. Livret Factions v0.2 (retours d'Emmanuel), livret de règles v0.16 et livret de référence v0.3 (« quelques unités »), glossaire v1.6. Mûmakil avec [Poison] au tir à 16, validé (D196).*
 

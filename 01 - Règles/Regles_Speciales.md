@@ -3,9 +3,9 @@ projet: "Batailles de la Terre du Milieu"
 type: "regles"
 phase: "1"
 statut: "brouillon-a-tester"
-date_maj: "2026-10-20"
+date_maj: "2026-11-29"
 tags: [BdTdM, "type/regles", "phase/1", "statut/brouillon"]
-version: "0.44"
+version: "0.45"
 ---
 
 # Batailles de la Terre du Milieu — Règles spéciales
@@ -327,7 +327,7 @@ Nouveau profil signature, type **Créature**, créé pour le Playtest #4 (Mordor
 - **6 PV**, **4 dés d'attaque** (classe 🔴).
 - **[Peur 2]** (ex-[Terreur], D185) : chaque Pouvoir = 2 Drapeaux.
 - **[Vigilant]** (socle, §2) : ne peut jamais subir de riposte.
-- **[Vol 4]** *(mot-clé [Vol X] défini au livret de référence, D186)* : à son activation, se déplace de **4 hexagones** sans tenir compte des figurines présentes sur le trajet (traverse librement unités et terrain).
+- **[Vol 4]** *(mot-clé [Vol X] défini au livret de référence, D186)* : à son activation, se déplace de **4 hexagones** sans tenir compte des figurines présentes sur le trajet (traverse librement unités et terrain). Sa **ligne de vue** est toujours dégagée, dans les deux sens, comme celle du Mûmakil (D207).
 - **Intrinsèques Créature** (D071, D143) : [Armure], [Peur 1] — [Peur 2] du profil remplace [Peur 1] (D185).
 
 > 🎲 **« Machine de terreur »** (verdict du Playtest #4) — a joué son rôle de pièce de rupture, mobile et intouchable au contre. Porte, en plus de ce profil générique, une règle strictement propre au scénario Pelennor (bonus contre l'unité de Théoden) : voir `[[Playtest4_Compte-rendu]]` et le document de scénario `03 - Scénarios/`, pas ce glossaire.
@@ -410,6 +410,8 @@ Traçabilité des règles sorties du glossaire actif le 2026-08-04 (D062).
 > 🔗 **Voir aussi** [[Regles_Base]] — [[Terrain]] — [[Regles_Points]] — [[Document_de_cadrage]]
 
 ---
+
+*Version : 0.45 — Phase 1 — 2026-11-29. **D207** : la ligne de vue d'une unité dotée de [Vol X], donc du Roi-Sorcier, est toujours dégagée, dans les deux sens (§4b).*
 
 *Version : 0.44 — Phase 1 — 2026-10-20. **D200** : [Charge écrasante], chaque Pouvoir donne au choix 1 touche ou 1 Drapeau ([Peur 1]), jamais les deux.*
 
